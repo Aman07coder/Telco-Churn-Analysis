@@ -1,8 +1,16 @@
 # Telco Customer Churn Analysis
 
+**Customer retention analytics case study** · Python · scikit-learn · Power BI
+
+[Dashboard](dashboard.png) · [Key findings](#key-findings) · [Model evaluation](#approach) · [Reproduce the analysis](#how-to-reproduce)
+
+> Exploratory analysis of 7,043 customer records and a baseline classification model, evaluated using accuracy, churn precision and churn recall.
+
+---
+
 ## Project overview
 
-This beginner-friendly data analysis project explores customer churn for a telecom company. It uses the Telco Customer Churn dataset, which contains 7,043 customers and 21 source columns. The goal is to understand how churn varies across customer groups and present the results in a one-page Power BI dashboard.
+This data analysis project explores customer churn for a telecom company. It uses the Telco Customer Churn dataset, which contains 7,043 customers and 21 source columns. The goal is to understand how churn varies across customer groups and present the results in a one-page Power BI dashboard.
 
 The project uses Python (pandas, matplotlib, seaborn, and scikit-learn) for data checks, exploratory analysis, and one baseline Logistic Regression model. Power BI is used for the dashboard.
 
